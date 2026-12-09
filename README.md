@@ -1,3 +1,5 @@
+<img width="1672" height="941" alt="Dreamy Pixel Coder Workspace" src="https://github.com/user-attachments/assets/3ec0c6f0-9591-4e35-b88d-e48df1aa6f72" />
+
 # Hey, I'm Khushi Singh 👋
 
 ### Full-Stack Developer | Building Ideas Into Functional Products
