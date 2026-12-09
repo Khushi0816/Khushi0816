@@ -1,8 +1,7 @@
-
 <!-- PROFILE BANNER -->
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/9ea2caaa-ada1-47c6-bc91-50a032f7fe1a" width="100%" alt="Khushi Singh - Full Stack Developer"/>
+  <img src="https://github.com/user-attachments/assets/5ad998bb-2496-40da-88a6-8cd8ebf36840" width="100%" alt="Khushi Singh - Full Stack Developer"/>
 </p>
 
 
