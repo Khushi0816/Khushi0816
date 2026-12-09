@@ -132,16 +132,25 @@ A student-focused productivity application designed to make learning resources a
 
 ## 💼 Professional Experience
 
-### Business Analytics Intern — MTSL
+### Web Developer Intern | Namisite Technologies
+*February 2026 – July 2026*
 
-`June 2025 – January 2026`
+**Technologies:** PHP · Laravel · phpMyAdmin · REST APIs · Flutter
 
-- Worked on business data analysis using Microsoft Excel.
-- Performed sales analysis, regional comparisons, and RFM analysis.
-- Explored month-over-month trends and forecasting.
-- Worked with Laravel, AdminLTE, Chart.js, and MySQL.
-- Assisted in developing and understanding data-driven dashboards.
-- Gained practical exposure to business intelligence and data visualization.
+- Gained practical experience in backend and web application development.
+- Worked with PHP and Laravel for server-side development.
+- Worked with MySQL for database management.
+- Explored REST API development and integration.
+
+### Business Analytics Intern | Motherson Technology Services Limited (MTSL)
+*November 2025 – January 2026*
+
+**Technologies:** Excel · FRD · Pivot Table · KPIs 
+
+- Worked on data analysis and business reporting.
+- Analyzed sales trends, regional performance and customer data.
+- Worked on Advance Excel.
+- Gained exposure to data-driven business decision-making.
 
 ---
 
@@ -156,26 +165,22 @@ A student-focused productivity application designed to make learning resources a
 
 ## 🎨 Beyond Technology
 
-### Coordinator — Art Society, MRIIRS
+### Student Coordinator & Creative Head | ETESM 2025
+
+- Served as Student Coordinator and Creative Head for ETESM 2025.
+- Contributed to creative planning, event coordination and execution.
+- Collaborated with team members to manage creative activities and event requirements.
+- Took responsibility for coordinating tasks and ensuring smooth execution.
+
+
+### Coordinator — AAREKH(Art Society), MRIIRS
+*2023-2024*
 
 - Coordinated creative activities, events, and exhibitions.
 - Worked with teams to organize and manage activities.
 - Developed communication, leadership, and organizational skills.
 
 I enjoy combining creativity with logical thinking, whether that's designing an interface, solving a technical problem, or coordinating a project.
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Khushi0816&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khushi0816&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Khushi0816&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
-</p>
 
 ---
 
